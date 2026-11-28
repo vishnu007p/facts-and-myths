@@ -27,8 +27,9 @@ status of those uploads. It also reads public video and channel statistics (titl
 durations) through the YouTube Data API.</p>
 
 <h2>Storage</h2>
-<p>Data is stored on the owner's private server only. OAuth tokens are stored securely and are never shared.
-Public statistics are kept for up to 12 months to compare popularity over time.</p>
+<p>Data is stored on the owner's private server only. The OAuth refresh token is kept in a file readable only by
+the server account that runs the tool, is never logged, and is never shared. Public statistics are kept to compare
+popularity over time and are deleted on request.</p>
 
 <h2>Sharing</h2>
 <p>No information is sold or shared with third parties.</p>
